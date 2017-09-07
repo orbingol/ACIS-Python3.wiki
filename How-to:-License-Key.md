@@ -1,4 +1,6 @@
-ACIS-Python can work with a proper ACIS license and the good thing is that you don't have to compile the module with the license key! In addition to the Python-wrapped version of ACIS, this package provides a license key reading function in _utilities.py_ file, which is `read_spa_license_key()`. All examples in this repository use this function to read the license key.
+ACIS-Python can work with a proper ACIS license and the good thing is that you don't have to compile the module with the license key!
+
+In addition to the Python-wrapped version of ACIS, this package provides a license key reading function in _utilities.py_ file, which is `read_spa_license_key()`. All examples in this repository use this function to read the license key.
 
 In this wiki page, I will try to explain how to create your license file. I will assume that you were able to compile and install the module without any problems.
 
